@@ -25,11 +25,11 @@
   "author": "foxy@teapot.ovh",
   "license": "AGPL-3.0-or-later",
   "dependencies": {
-    "node-addon-api": "^8.3.0",
+    "node-addon-api": "^8.9.0",
     "node-gyp-build": "^4.8.4"
   },
   "peerDependencies": {
-    "tree-sitter": "^0.26.9"
+    "tree-sitter": "^0.25.0"
   },
   "peerDependenciesMeta": {
     "tree_sitter": {
@@ -50,11 +50,14 @@
   "devDependencies": {
     "eslint-config-treesitter": "^1.0.2",
     "prebuildify": "^6.0.1",
-    "tree-sitter-cli": "^0.26.9"
+    "tree-sitter-cli": "^0.26.10"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
       "tree-sitter-cli"
+    ],
+    "ignoredBuiltDependencies": [
+      "tree-sitter"
     ]
   }
 }
