@@ -5,16 +5,16 @@ steps:
         branch: main
       - event: pull_request
         branch: main
-    image: codeberg.org/foxy/tree-sitter:0.24.4-r0
+    image: codeberg.org/foxy/tree-sitter:0.26.7-r0
     commands:
       - tree-sitter init-config
       # ISO Prolog
       - cd grammars/prolog/
-      - tree-sitter generate --no-bindings
+      - tree-sitter generate
       - tree-sitter test && tree-sitter parse examples/*.pl --quiet --time
       # Problog
       - cd ../../grammars/problog/
-      - tree-sitter generate --no-bindings
+      - tree-sitter generate
       - tree-sitter test && tree-sitter parse examples/*.pl --quiet --time
       # Syntax highlighting
       - cd ../.. && tree-sitter test
