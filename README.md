@@ -43,8 +43,10 @@ Highlight tests of all grammars are located at `tests/highlight/`.
 
 ### ISO Prolog
 
-- [_ISO Prolog standard, part 1: General core, ISO-IEC-13211-1_](https://annas-archive.org/md5/2ab8eeb4b91b6c75ccb9f80a8cc446e4)
-- [_ISO Prolog standard, part 2: Modules, ISO-IEC-13211-2_](https://annas-archive.org/md5/476731b3fea9384b12f5e6c2f42960c8)
+- _ISO Prolog standard, part 1: General core, ISO-IEC-13211-1_ (available for
+  free on shadow libraries)
+- _ISO Prolog standard, part 2: Modules, ISO-IEC-13211-2_ (available for free on
+  shadow libraries)
 
 ### ProbLog
 
