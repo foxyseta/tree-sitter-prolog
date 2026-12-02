@@ -52,4 +52,5 @@ Highlight tests of all grammars are located at `tests/highlight/`.
 
 - Angelika Kimmig. 2010. _A Probabilistic Prolog and its Applications (Een
   probabilistische prolog en zijn toepassingen)_. Doctoral dissertation.
-  Retrieved from https://lirias.kuleuven.be/handle/123456789/280932
+  Retrieved from
+  https://lirias.kuleuven.be/retrieve/e5999c29-5baf-4a08-89a3-1efd7f016620
