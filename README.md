@@ -50,7 +50,6 @@ Highlight tests of all grammars are located at `tests/highlight/`.
 
 ### ProbLog
 
-- [L. De Raedt, A. Kimmig and H. Toivonen. _ProbLog: A Probabilistic Prolog and
-  its Application in Link Discovery_. IJCAI 2007, Proceedings of the 20th
-  International Joint Conference on Artificial Intelligence, pp. 2462 - 2467,
-  2007.](https://lirias.kuleuven.be/bitstream/123456789/146072/1/ijcai07-problog.pdf)
+- Angelika Kimmig. 2010. _A Probabilistic Prolog and its Applications (Een
+  probabilistische prolog en zijn toepassingen)_. Doctoral dissertation.
+  Retrieved from https://lirias.kuleuven.be/handle/123456789/280932
