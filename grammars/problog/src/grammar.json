@@ -1748,8 +1748,7 @@
                     "value": "\n"
                   },
                   {
-                    "type": "STRING",
-                    "value": "\u0000"
+                    "type": "BLANK"
                   }
                 ]
               }
@@ -1804,10 +1803,6 @@
         {
           "type": "STRING",
           "value": "\n"
-        },
-        {
-          "type": "STRING",
-          "value": "\u0000"
         }
       ]
     },

@@ -59,17 +59,10 @@ const fields = {
   space_char = " ",
   horizontal_tab_char = "\t",
   new_line_char = "\n",
-  /* reasonable assumption: there are no NULL characters within the file. Use
-   * eof() instead once https://github.com/tree-sitter/tree-sitter/pull/2488 is
-   * in production (tree-sitter v0.23). The ISO specification does not deal with
-   * these, as it does not accept single line comments on the last line.
-   */
-  end_of_file_char = "\0",
   layout_char = choice(
     space_char,
     horizontal_tab_char,
     new_line_char,
-    end_of_file_char,
   ),
   // 6.5.5 Meta characters
   backslash_char = "\\",
@@ -86,7 +79,10 @@ const fields = {
   single_line_comment = seq(
     end_line_comment_char,
     /.*/,
-    choice(new_line_char, end_of_file_char),
+    /* Unlike the ISO specification, we make the final newline character optional,
+     * so that single line comments may be the last line of the file.
+     */
+    optional(new_line_char),
   ),
   bracketed_comment = seq(
     '/*',

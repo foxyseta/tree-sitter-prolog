@@ -79,3 +79,17 @@ test(a, "a-b && c").
         (double_quoted_list_notation))
       (close))
     (end)))
+
+========================
+Comment on the last line
+========================
+
+test_predicate.
+% a comment without a new line character
+---
+
+(source_file
+  (clause_term
+    (atom)
+    (end))
+  (comment))
