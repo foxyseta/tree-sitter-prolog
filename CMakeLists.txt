@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-prolog
-        VERSION "3.0.2"
+        VERSION "3.0.3"
         DESCRIPTION "Tree-sitter grammar for ISO Prolog"
         HOMEPAGE_URL "https://codeberg.org/tree-sitter-prolog.git"
         LANGUAGES C)
